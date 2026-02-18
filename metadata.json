@@ -1,0 +1,5 @@
+{
+  "name": "OmniBundler AI",
+  "description": "A powerful utility to bundle multi-file React apps into single HTML files, unbundle single files back into structures, and optimize for SEO/GEO using Gemini AI.",
+  "requestFramePermissions": []
+}
